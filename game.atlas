@@ -67,7 +67,14 @@ CityStateIcons/Mitla-type
   orig: 100, 100
   offset: 0, 0
   index: -1
-CityStateIcons/Tirana-type
+CityStateIcons/Prague-type
+  rotate: false
+  xy: 4, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Kuala Lumpur-type
   rotate: false
   xy: 4, 4
   size: 100, 100
@@ -96,6 +103,34 @@ CityStateIcons/Lagos-type
   offset: 0, 0
   index: -1
 CityStateIcons/Baku-type
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Kaohsiung-type
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Manama-type
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Ndola-type
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Georgetown-type
   rotate: false
   xy: 112, 4
   size: 100, 100
@@ -214,6 +249,20 @@ CityStateIcons/Bridgetown-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Nouméa-type
+  rotate: false
+  xy: 220, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Nassau-type
+  rotate: false
+  xy: 220, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Tórshavn-type
   rotate: false
   xy: 220, 4
@@ -222,6 +271,13 @@ CityStateIcons/Tórshavn-type
   offset: 0, 0
   index: -1
 CityStateIcons/Colchis-type
+  rotate: false
+  xy: 328, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Kuwait City-type
   rotate: false
   xy: 328, 4
   size: 100, 100
@@ -333,6 +389,41 @@ CityStateIcons/Kyzyl-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Skopje-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Masada-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Port Moresby-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/N'Djamena-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Gorkha-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Valletta-type
   rotate: false
   xy: 436, 4
@@ -362,6 +453,41 @@ CityStateIcons/Kandy-type
   offset: 0, 0
   index: -1
 CityStateIcons/Wittenberg-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Amritsar-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Chiang Mai-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Touba-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Mtskheta-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Cholula-type
   rotate: false
   xy: 544, 4
   size: 100, 100
@@ -424,6 +550,13 @@ CityStateIcons/Fez-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Tsukuba-type
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Nuuk-type
   rotate: false
   xy: 652, 4
@@ -431,7 +564,28 @@ CityStateIcons/Nuuk-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Tartu-type
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Ouagadougou-type
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Chaco Canyon-type
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Fairbanks-type
   rotate: false
   xy: 652, 4
   size: 100, 100
