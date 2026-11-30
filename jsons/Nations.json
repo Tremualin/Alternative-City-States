@@ -143,6 +143,30 @@
         "cities": ["Tsukuba"]
     },
     {
+        "name": "Leiden",
+        "adjective": ["Leiden"],
+        "cityStateType": "Leiden-type",
+        "declaringWar": "We have wanted this for a LONG time. War it shall be.",
+        "attacked": "Very well, we will kick you back to the ancient era!",
+        "defeated": "This isn't how it is supposed to be!",
+        "outerColor": [0, 0, 0],
+		"innerColor": [90, 175, 255],
+        "uniques": [],
+        "cities": ["Leiden"]
+    },
+    {
+        "name": "Timbuktu",
+        "adjective": ["Timbuktu"],
+        "cityStateType": "Timbuktu-type",
+        "declaringWar": "We have wanted this for a LONG time. War it shall be.",
+        "attacked": "Very well, we will kick you back to the ancient era!",
+        "defeated": "This isn't how it is supposed to be!",
+        "outerColor": [0, 0, 0],
+		"innerColor": [90, 175, 255],
+        "uniques": [],
+        "cities": ["Timbuktu"]
+    },
+    {
         "name": "Tartu",
         "adjective": ["Tartuan"],
         "cityStateType": "Tartu-type",
@@ -401,6 +425,18 @@
 		"cities": ["Lagos"]
 	},
 	{
+		"name": "Benin",
+		"adjective": ["Benin"],
+		"cityStateType": "Benin-type",
+
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [218, 93, 255],
+		"cities": ["Benin"]
+	},
+	{
 		"name": "Baku",
 		"adjective": ["Baku"],
 		"cityStateType": "Baku-type",
@@ -411,6 +447,28 @@
 		"outerColor": [0, 0, 0],
 		"innerColor": [210, 145, 75],
 		"cities": ["Baku"]
+	},
+	{
+		"name": "Ouro Preto",
+		"adjective": ["Ouro Preto"],
+		"cityStateType": "Ouro Preto-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [210, 145, 75],
+		"cities": ["Ouro Preto"]
+	},
+	{
+		"name": "Jamshedpur",
+		"adjective": ["Jamshedpur"],
+		"cityStateType": "Jamshedpur-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [210, 145, 75],
+		"cities": ["Jamshedpur"]
 	},
 	{
 		"name": "Kaohsiung",
@@ -484,6 +542,28 @@
 		"cities": ["Kabongo"]
 	},
 	{
+		"name": "Stanley",
+		"adjective": ["Stanley"],
+		"cityStateType": "Stanley-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [255, 216, 0],
+		"cities": ["Stanley"]
+	},
+	{
+		"name": "Quanzhou",
+		"adjective": ["Quanzhou"],
+		"cityStateType": "Quanzhou-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [255, 216, 0],
+		"cities": ["Quanzhou"]
+	},
+	{
 		"name": "Kuwait City",
 		"adjective": ["Kuwati"],
 		"cityStateType": "Kuwait City-type",
@@ -518,16 +598,16 @@
 		"cities": ["Valletta"]
 	},
 	{
-		"name": "Bamiyan",
-		"adjective": ["Afghans"],
-		"cityStateType": "Bamiyan-type",
+		"name": "Krujë",
+		"adjective": ["Krujë"],
+		"cityStateType": "Krujë-type",
 
 		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
 		"attacked": "Very well, we will kick you back to the ancient era!",
 		"defeated": "This isn't how it is supposed to be!",
 		"outerColor": [0, 0, 0],
 		"innerColor": [255, 86, 77],
-		"cities": ["Bamiyan"]
+		"cities": ["Krujë"]
 	},
 	{
 		"name": "Cetinje",
@@ -590,16 +670,40 @@
         "cities": ["Gorkha"]
     },
     {
-        "name": "Skopje",
-        "adjective": ["Skopje"],
-        "cityStateType": "Skopje-type",
+        "name": "Ajaccio",
+        "adjective": ["Ajaccio"],
+        "cityStateType": "Ajaccio-type",
         "declaringWar": "We have wanted this for a LONG time. War it shall be.",
         "attacked": "Very well, we will kick you back to the ancient era!",
         "defeated": "This isn't how it is supposed to be!",
         "outerColor": [0, 0, 0],
 		"innerColor": [255, 86, 77],
         "uniques": [],
-        "cities": ["Skopje"]
+        "cities": ["Ajaccio"]
+    },
+    {
+        "name": "Elmina",
+        "adjective": ["Elmina"],
+        "cityStateType": "Elmina-type",
+        "declaringWar": "We have wanted this for a LONG time. War it shall be.",
+        "attacked": "Very well, we will kick you back to the ancient era!",
+        "defeated": "This isn't how it is supposed to be!",
+        "outerColor": [0, 0, 0],
+		"innerColor": [255, 86, 77],
+        "uniques": [],
+        "cities": ["Elmina"]
+    },
+    {
+        "name": "Iturea",
+        "adjective": ["Iturea"],
+        "cityStateType": "Iturea-type",
+        "declaringWar": "We have wanted this for a LONG time. War it shall be.",
+        "attacked": "Very well, we will kick you back to the ancient era!",
+        "defeated": "This isn't how it is supposed to be!",
+        "outerColor": [0, 0, 0],
+		"innerColor": [255, 86, 77],
+        "uniques": [],
+        "cities": ["Iturea"]
     },
     {
         "name": "Masada",
@@ -614,27 +718,27 @@
         "cities": ["Masada"]
     },
     {
-        "name": "Harappa",
-        "adjective": ["Harappan"],
-        "cityStateType": "Harappa-type",
+        "name": "Eibar",
+        "adjective": ["Eibar"],
+        "cityStateType": "Eibar-type",
         "declaringWar": "We have wanted this for a LONG time. War it shall be.",
         "attacked": "Very well, we will kick you back to the ancient era!",
         "defeated": "This isn't how it is supposed to be!",
         "outerColor": [0, 0, 0],
 		"innerColor": [255, 86, 77],
         "uniques": [],
-        "cities": ["Harappa"]
+        "cities": ["Eibar"]
     },
 	{
-		"name": "Cyrene",
-		"adjective": ["Cyrene"],
-		"cityStateType": "Cyrene-type",
+		"name": "Inuvik",
+		"adjective": ["Inuvik"],
+		"cityStateType": "Inuvik-type",
 		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
 		"attacked": "Very well, we will kick you back to the ancient era!",
 		"defeated": "This isn't how it is supposed to be!",
 		"outerColor": [0, 0, 0],
 		"innerColor": [218, 93, 255],
-		"cities": ["Cyrene"]
+		"cities": ["Inuvik"]
 	},
 	{
 		"name": "Havana",
@@ -679,6 +783,28 @@
 		"outerColor": [0, 0, 0],
 		"innerColor": [218, 93, 255],
 		"cities": ["Qufu"]
+	},
+	{
+		"name": "Mount Athos",
+		"adjective": ["Mount Athos"],
+		"cityStateType": "Mount Athos-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [255, 255, 255],
+		"cities": ["Mount Athos"]
+	},
+	{
+		"name": "Yazd",
+		"adjective": ["Yazd"],
+		"cityStateType": "Yazd-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [255, 255, 255],
+		"cities": ["Yazd"]
 	},
 	{
 		"name": "Amritsar",
@@ -801,6 +927,28 @@
 		"outerColor": [0, 0, 0],
 		"innerColor": [56, 255, 112],
 		"cities": ["Montevideo"]
+	},
+	{
+		"name": "Chimbote",
+		"adjective": ["Chimbote"],
+		"cityStateType": "Chimbote-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [56, 255, 112],
+		"cities": ["Chimbote"]
+	},
+	{
+		"name": "Tidore",
+		"adjective": ["Tidore"],
+		"cityStateType": "Tidore-type",
+		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
+		"attacked": "Very well, we will kick you back to the ancient era!",
+		"defeated": "This isn't how it is supposed to be!",
+		"outerColor": [0, 0, 0],
+		"innerColor": [56, 255, 112],
+		"cities": ["Tidore"]
 	},
 	{
 		"name": "Nouméa",

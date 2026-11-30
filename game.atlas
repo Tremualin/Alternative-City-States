@@ -88,7 +88,7 @@ CityStateIcons/Havana-type
   orig: 100, 100
   offset: 0, 0
   index: -1
-CityStateIcons/Cyrene-type
+CityStateIcons/Inuvik-type
   rotate: false
   xy: 4, 4
   size: 100, 100
@@ -102,7 +102,28 @@ CityStateIcons/Lagos-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Benin-type
+  rotate: false
+  xy: 4, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Baku-type
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Ouro Preto-type
+  rotate: false
+  xy: 112, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Jamshedpur-type
   rotate: false
   xy: 112, 4
   size: 100, 100
@@ -249,6 +270,20 @@ CityStateIcons/Bridgetown-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Chimbote-type
+  rotate: false
+  xy: 220, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Tidore-type
+  rotate: false
+  xy: 220, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Nouméa-type
   rotate: false
   xy: 220, 4
@@ -271,6 +306,20 @@ CityStateIcons/Tórshavn-type
   offset: 0, 0
   index: -1
 CityStateIcons/Colchis-type
+  rotate: false
+  xy: 328, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Stanley-type
+  rotate: false
+  xy: 328, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Quanzhou-type
   rotate: false
   xy: 328, 4
   size: 100, 100
@@ -361,6 +410,20 @@ CityStateIcons/Gorkha-type
   orig: 100, 100
   offset: 0, 0
   index: -1
+CityStateIcons/Ajaccio-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Elmina-type
+  rotate: false
+  xy: 436, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
 CityStateIcons/Cetinje-type
   rotate: false
   xy: 436, 4
@@ -368,14 +431,14 @@ CityStateIcons/Cetinje-type
   orig: 100, 100
   offset: 0, 0
   index: -1
-CityStateIcons/Bamiyan-type
+CityStateIcons/Krujë-type
   rotate: false
   xy: 436, 4
   size: 100, 100
   orig: 100, 100
   offset: 0, 0
   index: -1
-CityStateIcons/Harappa-type
+CityStateIcons/Eibar-type
   rotate: false
   xy: 436, 4
   size: 100, 100
@@ -389,7 +452,7 @@ CityStateIcons/Kyzyl-type
   orig: 100, 100
   offset: 0, 0
   index: -1
-CityStateIcons/Skopje-type
+CityStateIcons/Iturea-type
   rotate: false
   xy: 436, 4
   size: 100, 100
@@ -453,6 +516,20 @@ CityStateIcons/Kandy-type
   offset: 0, 0
   index: -1
 CityStateIcons/Wittenberg-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Mount Athos-type
+  rotate: false
+  xy: 544, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Yazd-type
   rotate: false
   xy: 544, 4
   size: 100, 100
@@ -544,6 +621,20 @@ CityStateIcons/Nalanda-type
   offset: 0, 0
   index: -1
 CityStateIcons/Fez-type
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Leiden-type
+  rotate: false
+  xy: 652, 4
+  size: 100, 100
+  orig: 100, 100
+  offset: 0, 0
+  index: -1
+CityStateIcons/Timbuktu-type
   rotate: false
   xy: 652, 4
   size: 100, 100
