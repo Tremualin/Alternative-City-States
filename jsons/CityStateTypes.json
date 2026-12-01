@@ -999,9 +999,11 @@
         "name": "Religious",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away"
         ],
         "color": [255, 255, 255]
     },
@@ -1009,11 +1011,13 @@
         "name": "Yazd-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith] from every [Desert]",
             "[+1 Food] from every [Oasis]",
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +1 Gold] from every [Desert]",
             "[+2 Food, +1 Faith] from every [Oasis]"
         ],
@@ -1023,10 +1027,12 @@
         "name": "Mount Athos-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith, +1 Culture] from every [Forest]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +2 Culture] from every [Forest]"
         ],
         "color": [255, 255, 255]
@@ -1035,11 +1041,13 @@
         "name": "Amritsar-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+2 Faith] from all [National Wonder] buildings",
             "[+2 Faith] from all [Wonder] buildings"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+4 Faith, +2 Production] from all [National Wonder] buildings",
             "[+4 Faith, +2 Production] from all [Wonder] buildings"
         ],
@@ -1049,10 +1057,12 @@
         "name": "Chiang Mai-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith, +1 Culture] from every [Jungle]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +2 Culture] from every [Jungle]"
         ],
         "color": [255, 255, 255]
@@ -1061,10 +1071,12 @@
         "name": "Cholula-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+2 Faith, +1 Culture] from every [All Trade Route]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+4 Faith, +2 Culture] from every [All Trade Route]"
         ],
         "color": [255, 255, 255]
@@ -1073,10 +1085,12 @@
         "name": "Wittenberg-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith] from all [Faith] buildings"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +1 Science] from all [Faith] buildings"
         ],
         "color": [255, 255, 255]
@@ -1085,10 +1099,12 @@
         "name": "Chinguetti-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith, +1 Culture] [in cities following our religion]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +2 Culture] [in cities following our religion]"
         ],
         "color": [255, 255, 255]
@@ -1097,10 +1113,12 @@
         "name": "Kandy-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+25]% Yield from every [Natural Wonder]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+50]% Yield from every [Natural Wonder]"
         ],
         "color": [255, 255, 255]
@@ -1109,10 +1127,12 @@
         "name": "Mtskheta-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+2 Faith, +1 Culture] from every [Mountain]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+4 Faith, +2 Culture] from every [Mountain]"
         ],
         "color": [255, 255, 255]
@@ -1121,10 +1141,12 @@
         "name": "Touba-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith, +1 Production] from every [Quarry]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +2 Production] from every [Quarry]"
         ],
         "color": [255, 255, 255]
@@ -1133,10 +1155,12 @@
         "name": "La Venta-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith] from every [Camp]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith, +1 Production] from every [Camp]"
         ],
         "color": [255, 255, 255]
@@ -1145,6 +1169,7 @@
         "name": "Ife-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[Faith] cost of purchasing items in cities [-15]%"
         ],
         "allyBonusUniques":  [
@@ -1157,10 +1182,12 @@
         "name": "Thimphu-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+2 Faith] from every [Mountain]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+3 Faith, +1 Happiness] from every [Mountain]"
         ],
         "color": [255, 255, 255]
@@ -1169,10 +1196,12 @@
         "name": "Kathmandu-type",
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+1] tiles away",
             "[+1 Faith] from every [Hill]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
+            "Religion naturally spreads to cities [+2] tiles away",
             "[+2 Faith] from every [Hill]"
         ],
         "color": [255, 255, 255]
