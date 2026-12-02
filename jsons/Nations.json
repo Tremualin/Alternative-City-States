@@ -399,6 +399,7 @@
 	{
 		"name": "Lusaka",
 		"adjective": ["Lusaka"],
+		"cityStateType": "Lusaka-type",
 		"startBias": ["Plains", "Hill", "Avoid [Coast]"],
 		"declaringWar": "We have wanted this for a LONG time. War it shall be.",
 		"attacked": "Very well, we will kick you back to the ancient era!",
