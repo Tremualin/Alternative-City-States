@@ -3,10 +3,12 @@
     {
         "name": "Scientific",
         "friendBonusUniques":  [
-            "[+4 Science] <for every [1 + floor([Era number] / 2)]>"
+            "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]"
         ],
         "allyBonusUniques":  [
-            "[+8 Science] <for every [1 + floor([Era number] / 2)]>"
+            "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]"
         ],
         "color": [90, 175, 255],
     },
@@ -14,10 +16,12 @@
         "name": "Leiden-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[Great Scientist] is earned [15]% faster"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[Great Scientist] is earned [30]% faster"
         ],
         "color": [90, 175, 255],
@@ -26,10 +30,12 @@
         "name": "Timbuktu-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+2 Science, +1 Gold] from each Trade Route"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+4 Science, +2 Gold] from each Trade Route"
         ],
         "color": [90, 175, 255],
@@ -38,10 +44,12 @@
         "name": "Tsukuba-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+2 Science, +1 Production] from every [Great Improvement]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+4 Science, +2 Production] from every [Great Improvement]"
         ],
         "color": [90, 175, 255],
@@ -50,10 +58,12 @@
         "name": "Tartu-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Science] from every [Lumber mill]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Science, +1 Production] from every [Lumber mill]"
         ],
         "color": [90, 175, 255],
@@ -62,11 +72,13 @@
         "name": "Ouagadougou-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+2 Science, +1 Food] from every [Oasis]",
             "[+1 Science] from every [Flood plains]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+4 Science, +2 Food] from every [Oasis]",
             "[+2 Science, +1 Production] from every [Flood plains]"
         ],
@@ -76,10 +88,12 @@
         "name": "Fairbanks-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Science] from every [Camp]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+1 Science, +1 Gold] from every [Camp]"
         ],
         "color": [90, 175, 255],
@@ -88,10 +102,12 @@
         "name": "Chaco Canyon-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Science, +1 Food] from every [Desert]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Science, +1 Food, +1 Production] from every [Desert]"
         ],
         "color": [90, 175, 255],
@@ -100,10 +116,12 @@
         "name": "Gundeshapur-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Science] from all [Science] buildings"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Science] from all [Science] buildings"
         ],
         "color": [90, 175, 255],
@@ -112,11 +130,13 @@
         "name": "Dunedin-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+2 Science] from all [University] buildings",
             "[+1 Science] from every [Coast]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+3 Science, +1 Production] from all [University] buildings",
             "[+1 Science, +1 Production] from every [Coast]"
         ],
@@ -126,10 +146,12 @@
         "name": "Islamabad-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Science] from every specialist [in all cities]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Science] from every specialist [in all cities]"
         ],
         "color": [90, 175, 255],
@@ -138,10 +160,12 @@
         "name": "Geneva-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+10]% [Science] <when not at war>"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+20]% [Science] <when not at war>"
         ],
         "color": [90, 175, 255],
@@ -150,10 +174,12 @@
         "name": "Nalanda-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+2 Faith] from all [Science] buildings"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Faith, +2 Culture] from all [Science] buildings"
         ],
         "color": [90, 175, 255],
@@ -162,10 +188,12 @@
         "name": "Fez-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Science] from all [Faith] buildings"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Science] from all [Faith] buildings"
         ],
         "color": [90, 175, 255],
@@ -174,11 +202,13 @@
         "name": "Nuuk-type",
         "friendBonusUniques":  [
             "[+4 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Science]",
             "[+1 Food, +1 Production] from every [Tundra]",
             "[+1 Food, +1 Production] from every [Snow]"
         ],
         "allyBonusUniques":  [
             "[+8 Science] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Science]",
             "[+2 Food, +2 Production] from every [Tundra]",
             "[+3 Food, +3 Production] from every [Snow]"
         ],
@@ -189,12 +219,12 @@
         "name": "Industrial",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns"
+            "[-5]% construction time for [All] improvements"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns"
+            "[-10]% construction time for [All] improvements"
         ],
         "color": [210, 145, 75]
     },  
@@ -202,13 +232,13 @@
         "name": "Ouro Preto-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Hill]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+1 Production, +1 Gold] from every [Hill]"
         ],
         "color": [210, 145, 75]
@@ -217,13 +247,13 @@
         "name": "Jamshedpur-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[-25]% maintenance on road & railroads"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[-50]% maintenance on road & railroads"
         ],
         "color": [210, 145, 75]
@@ -232,13 +262,13 @@
         "name": "Kaohsiung-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+2 Production, +1 Gold] from each Trade Route"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+4 Production, +2 Gold] from each Trade Route"
         ],
         "color": [210, 145, 75]
@@ -247,13 +277,13 @@
         "name": "Manama-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+15]% Production when constructing [All] buildings [in all coastal cities]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+30]% Production when constructing [All] buildings [in all coastal cities]"
         ],
         "color": [210, 145, 75]
@@ -262,13 +292,13 @@
         "name": "Ndola-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Mine]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production, +1 Gold] from every [Mine]"
         ],
         "color": [210, 145, 75]
@@ -277,13 +307,13 @@
         "name": "Georgetown-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [River]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production, +1 Gold] from every [River]"
         ],
         "color": [210, 145, 75]
@@ -292,13 +322,13 @@
         "name": "Baku-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Strategic resource]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production] from every [Strategic resource]"
         ],
         "color": [210, 145, 75]
@@ -307,13 +337,13 @@
         "name": "Hong Kong-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+5]% Production when constructing [All] buildings [in all cities]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+15]% Production when constructing [All] buildings [in all cities]"
         ],
         "color": [210, 145, 75]
@@ -322,13 +352,13 @@
         "name": "Singapore-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production, +1 Food] from all [Gold] buildings"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production, +2 Food] from all [Gold] buildings"
         ],
         "color": [210, 145, 75]
@@ -337,13 +367,13 @@
         "name": "Auckland-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Fishing Boats]",
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+1 Production] from every [Fishing Boats]",
             "[+1 Production] from every [Coast]"
         ],
@@ -353,13 +383,13 @@
         "name": "Gaborone-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Luxury resource]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production] from every [Luxury resource]"
         ],
         "color": [210, 145, 75]
@@ -368,13 +398,13 @@
         "name": "Lima-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-10]% construction time for [All] improvements",
             "[+1 Food, +1 Production] from every [Mountain]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Food, +2 Production] from every [Mountain]"
         ],
         "color": [210, 145, 75]
@@ -383,13 +413,13 @@
         "name": "Tallinn-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Lumber mill]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production, +1 Gold] from every [Lumber mill]"
         ],
         "color": [210, 145, 75]
@@ -398,13 +428,13 @@
         "name": "Lusaka-type",
         "friendBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[30] turns",
+            "[-5]% construction time for [All] improvements",
             "[+1 Production] from every [Quarry]"
         ],
         "allyBonusUniques":  [
             "[+1 Production] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Production] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "Provides [Worker] units every ≈[15] turns",
+            "[-10]% construction time for [All] improvements",
             "[+2 Production, +1 Gold] from every [Quarry]"
         ],
         "color": [210, 145, 75]
@@ -414,10 +444,12 @@
         "name": "Maritime",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>"
+            "Provides [Worker] units every ≈[15] turns"
         ],
         "color": [56, 255, 112]
     },
@@ -425,11 +457,13 @@
         "name": "Chimbote-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+2 Food] from every [Fish]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+3 Food, +1 Production] from every [Fish]"
 
         ],
@@ -439,13 +473,14 @@
         "name": "Tidore-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food] from every [Luxury resource]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
-            "[+2 Food] from every [Luxury resource]",
-            "[+1] Movement <for [Embarked] units>"
+            "Provides [Worker] units every ≈[15] turns",
+            "[+2 Food] from every [Luxury resource]"
 
         ],
         "color": [56, 255, 112]
@@ -454,11 +489,13 @@
         "name": "Nouméa-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+15]% growth [in all cities]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+30]% growth [in all cities]"
 
         ],
@@ -468,11 +505,13 @@
         "name": "Nassau-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food, +1 Gold] from every [Water resource]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Food, +2 Gold] from every [Water resource]"
 
         ],
@@ -482,12 +521,14 @@
         "name": "Tórshavn-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food, +1 Production] from every [Tundra]", 
             "[+1 Food] from every [Coast]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Food, +1 Production] from every [Tundra]",
             "[+1 Food, +1 Science] from every [Coast]"
 
@@ -498,11 +539,13 @@
         "name": "Bridgetown-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food, +1 Gold] from every [Plantation]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Food, +2 Gold] from every [Plantation]"
         ],
         "color": [56, 255, 112]
@@ -511,11 +554,13 @@
         "name": "Bangkok-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+2 Food, +1 Gold] from each Trade Route"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+4 Food, +2 Gold] from each Trade Route"
         ],
         "color": [56, 255, 112]
@@ -524,12 +569,14 @@
         "name": "Kampala-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food, +1 Science] from every [Lakes]",
             "[+1 Food] from every [Farm] <in [Fresh Water] tiles>"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Food, +2 Science] from every [Lakes]",
             "[+1 Food, +1 Gold] from every [Farm] <in [Fresh Water] tiles>"
         ],
@@ -539,12 +586,14 @@
         "name": "Kingston-type",
         "friendBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Gold] from every [Fishing Boats]",
             "[+1 Gold] from every [Atoll]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Gold, +1 Food] from every [Fishing Boats]",
             "[+2 Gold, +1 Food] from every [Atoll]"
         ],
@@ -554,11 +603,13 @@
         "name": "Cahokia-type",
         "friendBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food] from every [River]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Food, +1 Culture] from every [River]"
         ],
         "color": [56, 255, 112]
@@ -567,11 +618,13 @@
         "name": "Santo Domingo-type",
         "friendBonusUniques": [   
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[-25]% construction time for [All] improvements"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[-50]% construction time for [All] improvements"
         ],
         "color": [56, 255, 112]
@@ -580,11 +633,13 @@
         "name": "Paramaribo-type",
         "friendBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Production, +1 Science] from every [Jungle]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Production, +2 Science] from every [Jungle]"
         ],
         "color": [56, 255, 112]
@@ -593,11 +648,13 @@
         "name": "Jolo-type",
         "friendBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Food] from every [Fishing Boats]",
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+1 Food] from every [Fishing Boats]",
             "[+1 Food] from every [Coast]"    
         ],
@@ -607,11 +664,13 @@
         "name": "Montevideo-type",
         "friendBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[20] turns",
             "[+1 Culture] from every [Coastal]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [1 + floor([Era number] / 2)]>",
             "[+1 Food] [in all cities] <for every [1 + floor([Era number] / 2)]>",
+            "Provides [Worker] units every ≈[15] turns",
             "[+2 Culture] from every [Coastal]"  
         ],
         "color": [56, 255, 112]
@@ -847,6 +906,7 @@
         "name": "Cultured",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>"
@@ -857,10 +917,12 @@
         "name": "Benin-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from every [Great Work]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture, +1 Production] from every [Great Work]"
         ],
         "color": [218, 93, 255]
@@ -869,10 +931,12 @@
         "name": "Lagos-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from every specialist [in all cities]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture] from every specialist [in all cities]"
         ],
         "color": [218, 93, 255]
@@ -881,10 +945,12 @@
         "name": "Hanoi-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from all [Happiness] buildings"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+3 Culture] from all [Happiness] buildings"
         ],
         "color": [218, 93, 255]
@@ -893,10 +959,12 @@
         "name": "Qufu-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from all [Science] buildings"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture, +1 Science] from all [Science] buildings"
         ],
         "color": [218, 93, 255]
@@ -905,10 +973,12 @@
         "name": "Monaco-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from every [Luxury resource]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+1 Culture, +1 Gold] from every [Luxury resource]"
         ],
         "color": [218, 93, 255]
@@ -917,11 +987,13 @@
         "name": "Phnom Penh-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from all [National Wonder] buildings",
             "[+1 Culture] from all [Wonder] buildings"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture, +1 Faith] from all [National Wonder] buildings",
             "[+2 Culture, +1 Faith] from all [Wonder] buildings"
         ],
@@ -931,11 +1003,13 @@
         "name": "Riga-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
-            "[+1 Culture] <in cities connected to the capital>"
+            "[+5]% of excess happiness converted to [Culture]",
+            "[+10]% [Culture] <during a Golden Age>"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
-            "[+2 Culture, +1 Production] <in cities connected to the capital>"
+            "[+10]% of excess happiness converted to [Culture]",
+            "[+20]% [Culture] <during a Golden Age>"
         ],
         "color": [218, 93, 255]
     },
@@ -943,10 +1017,12 @@
         "name": "Caguana-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from every [Pasture]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture, +1 Happiness] from every [Pasture]"
         ],
         "color": [218, 93, 255]
@@ -955,10 +1031,12 @@
         "name": "Mohenjo-Daro-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Food, +1 Culture, +1 Gold] from every [Lakes]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+1 Culture] from all [Food] buildings",
             "[+2 Food, +2 Culture, +2 Gold] from every [Lakes]"
         ],
@@ -968,10 +1046,12 @@
         "name": "Mitla-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture] from all [Food] buildings"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture, +1 Food] from all [Food] buildings"
         ],
         "color": [218, 93, 255]
@@ -980,10 +1060,12 @@
         "name": "Prague-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+5]% [Culture] [in all cities]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+10]% [Culture] [in all cities]"
         ],
         "color": [218, 93, 255]
@@ -992,10 +1074,12 @@
         "name": "Havana-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Food, +1 Culture] from every [Plantation]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Food, +2 Culture] from every [Plantation]"
         ],
         "color": [218, 93, 255]
@@ -1004,10 +1088,12 @@
         "name": "Kuala Lumpur-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Culture, +1 Gold] from every [Jungle]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Culture, +2 Gold] from every [Jungle]"
         ],
         "color": [218, 93, 255]
@@ -1016,10 +1102,12 @@
         "name": "Inuvik-type",
         "friendBonusUniques": [
             "[+4 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+5]% of excess happiness converted to [Culture]",
             "[+1 Food] from every [Camp]"
         ],
         "allyBonusUniques": [
             "[+8 Culture] <for every [1 + floor([Era number] / 2)]>",
+            "[+10]% of excess happiness converted to [Culture]",
             "[+2 Food, +1 Culture] from every [Camp]"
         ],
         "color": [218, 93, 255]
@@ -1130,12 +1218,14 @@
         "friendBonusUniques":  [
             "[+4 Faith] <for every [1 + floor([Era number] / 2)]>",
             "Religion naturally spreads to cities [+1] tiles away",
-            "[+1 Faith, +1 Culture] [in cities following our religion]"
+            "[+5]% [Faith] [in cities following our religion]",
+            "[+2]% [Culture] [in cities following our religion]"
         ],
         "allyBonusUniques":  [
             "[+8 Faith] <for every [1 + floor([Era number] / 2)]>",
             "Religion naturally spreads to cities [+2] tiles away",
-            "[+2 Faith, +2 Culture] [in cities following our religion]"
+            "[+10]% [Faith] [in cities following our religion]",
+            "[+5]% [Culture] [in cities following our religion]"
         ],
         "color": [255, 255, 255]
     },
@@ -1240,21 +1330,21 @@
     {
         "name": "Militaristic",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns"
+            "Provides [{Military} {Land}] units every ≈[20] turns"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns"
+            "Provides [{Military} {Land}] units every ≈[15] turns"
         ],
         "color": [255, 86, 77]
     },
     {
         "name": "Ajaccio-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[Great General] is earned [15]% faster"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[Great General] is earned [30]% faster"
         ],
         "color": [255, 86, 77]
@@ -1262,11 +1352,11 @@
     {
         "name": "Elmina-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% City Strength from defensive buildings <in [Coastal] cities>",
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% City Strength from defensive buildings <in [Coastal] cities>",
         ],
         "color": [255, 86, 77]
@@ -1274,11 +1364,11 @@
     {
         "name": "Gorkha-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Melee] units>",
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength <for [Melee] units>",
         ],
         "color": [255, 86, 77]
@@ -1286,11 +1376,11 @@
     {
         "name": "N'Djamena-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Military] units> <when fighting in [Open terrain] tiles>"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength <for [Military] units> <when fighting in [Open terrain] tiles>"
         ],
         "color": [255, 86, 77]
@@ -1298,11 +1388,11 @@
     {
         "name": "Port Moresby-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Water] units>",
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength <for [Water] units>",
             "[+1] Movement <for [Water] units>"
         ],
@@ -1311,11 +1401,11 @@
     {
         "name": "Iturea-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Ranged] units>"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength <for [Ranged] units>"
         ],
         "color": [255, 86, 77]
@@ -1323,11 +1413,11 @@
     {
         "name": "Masada-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Military] units> <when defending>"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength <for [Military] units> <when defending>"
         ],
         "color": [255, 86, 77]
@@ -1335,11 +1425,11 @@
     {
         "name": "Kyzyl-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Mounted] units>"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+1] Movement <for [Mounted] units>",
             "[+15]% Strength <for [Mounted] units>"
         ],
@@ -1348,11 +1438,11 @@
     {
         "name": "Eibar-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+25]% [Strategic] resource production"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+50]% [Strategic] resource production"
         ],
         "color": [255, 86, 77]
@@ -1360,11 +1450,11 @@
     {
         "name": "Krujë-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength <for [Military] units> <when fighting in [Rough terrain] tiles>"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength <for [Military] units> <when fighting in [Rough terrain] tiles>"
         ],
         "color": [255, 86, 77]
@@ -1372,11 +1462,11 @@
     {
         "name": "Cetinje-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Production when constructing [Military] units [in all cities]"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Production when constructing [Military] units [in all cities]"
         ],
         "color": [255, 86, 77]
@@ -1384,11 +1474,11 @@
     {
         "name": "Valletta-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[+15]% Strength for cities"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[+30]% Strength for cities"
         ],
         "color": [255, 86, 77]
@@ -1396,11 +1486,11 @@
     {
         "name": "Troy-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "[-15]% XP required for promotions"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "[-30]% XP required for promotions"
         ],
         "color": [255, 86, 77]
@@ -1408,12 +1498,12 @@
     {
         "name": "Kabongo-type",
         "friendBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[15] turns",
+            "Provides [{Military} {Land}] units every ≈[20] turns",
             "Military Units gifted from City-States start with [+15] XP",
             "New [Military] units start with [+15] XP [in all cities]"
         ],
         "allyBonusUniques": [
-            "Provides [{Military} {Land}] units every ≈[10] turns",
+            "Provides [{Military} {Land}] units every ≈[15] turns",
             "Military Units gifted from City-States start with [+30] XP",
             "New [Military] units start with [+30] XP [in all cities]"
         ],
