@@ -616,16 +616,24 @@
     },
     {
         "name": "Santo Domingo-type",
-        "friendBonusUniques": [   
+        "friendBonusUniques": [
             "[+1 Food] [in capital] <for every [3] [3 + [Era number]]>",
             "Provides [Worker] units every ≈[30] turns",
-            "[-25]% construction time for [All] improvements"
+            "[+15]% Production when constructing [Temple] buildings [in all cities]",
+            "[+15]% Production when constructing [Walls] buildings [in all cities]",
+            "[+15]% Production when constructing [Castle] buildings [in all cities]",
+            "[+15]% Production when constructing [University] buildings [in all cities]",
+            "[+15]% Production when constructing [Hospital] buildings [in all cities]"
         ],
         "allyBonusUniques": [
             "[+1 Food] [in capital] <for every [3] [3 + [Era number]]>",
             "[+1 Food] [in all cities] <for every [3] [3 + [Era number]]>",
             "Provides [Worker] units every ≈[20] turns",
-            "[-50]% construction time for [All] improvements"
+            "[+30]% Production when constructing [Temple] buildings [in all cities]",
+            "[+30]% Production when constructing [Walls] buildings [in all cities]",
+            "[+30]% Production when constructing [Castle] buildings [in all cities]",
+            "[+30]% Production when constructing [University] buildings [in all cities]",
+            "[+30]% Production when constructing [Hospital] buildings [in all cities]"
         ],
         "color": [56, 255, 112]
     },
